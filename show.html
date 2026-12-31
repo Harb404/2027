@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One more surprise 💌</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at 50% 30%, #1e2a5e, #050a1f); color: #fff; font-family: 'Nunito', sans-serif; text-align: center }
+        main { padding: 24px; max-width: 420px; line-height: 1.7 }
+        h1 { font: 700 2.6rem 'Dancing Script', cursive; margin: 0 0 12px }
+        button, a { display: inline-block; margin-top: 20px; border: 0; border-radius: 50px; padding: 12px 28px; background: #ec4899; color: #fff; font: 700 1rem 'Nunito', sans-serif; text-decoration: none; cursor: pointer }
+        #msg[hidden] { display: none }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>One more thing 💌</h1>
+        <button onclick="this.hidden = true; document.getElementById('msg').hidden = false">Open it 💙</button>
+        <div id="msg" hidden>
+            <p>Happy New Year, Baby Fhettyy. Salamat kay naa ka. I love you, and I'm excited for 2027 with you. 🎆</p>
+            <a href="index.html" onclick="if (document.referrer) { location.href = document.referrer; return false }">Start again</a>
+        </div>
+    </main>
+</body>
+</html>
