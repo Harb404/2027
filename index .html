@@ -725,7 +725,7 @@
 
             function frame(now) {
                 if (!c.isConnected) return;
-                start ? ? = now;
+                start ??= now;
                 const s = (now - start) / 1000;
                 const p = Math.min(s / 2.6, 1),
                     cam = rise * p * p * (3 - 2 * p);
@@ -796,7 +796,7 @@
             }
             requestAnimationFrame(frame);
         }
-        addEventListener('pageshow', () => document.getElementById('big') ? .remove());
+        addEventListener('pageshow', () => document.getElementById('big')?.remove());
     </script>
 </body>
 
